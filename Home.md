@@ -99,6 +99,20 @@ Silhouette score and elbow method graphs are displayed.
 
 Program:
 
+![](https://github.com/chaitanyasailesh/lab-1/blob/master/lab1/documentation/6-1%20code.png)
+
+![](https://github.com/chaitanyasailesh/lab-1/blob/master/lab1/documentation/6-2%20code.png)
+
+![](https://github.com/chaitanyasailesh/lab-1/blob/master/lab1/documentation/6-3%20code.png)
+
+output:-
+
+![](https://github.com/chaitanyasailesh/lab-1/blob/master/lab1/documentation/6-1output.png)
+
+![](https://github.com/chaitanyasailesh/lab-1/blob/master/lab1/documentation/6-2%20output.png)
+
+![](https://github.com/chaitanyasailesh/lab-1/blob/master/lab1/documentation/6-3%20output.png)
+
 
  
 
