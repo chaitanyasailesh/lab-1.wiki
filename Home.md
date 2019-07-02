@@ -7,8 +7,10 @@ class id : 17
 member 3 : Raziuddin Ahamed
 class id : 34
 
-program 1:- Given a list of tuples , dictionary data has to be formed from the given user input and the keys , values are to be sorted.
+program 1:- Given a list of tuples , dictionary data has to be created from the given user input and the keys , values are to be sorted.
 Here sorted(),lambda are used.
-program:
+program and output:
+
+
 
 
